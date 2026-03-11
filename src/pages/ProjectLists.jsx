@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React, { use, useEffect } from "react";
 import { BiBadge } from "react-icons/bi";
 import { FaArrowLeft, FaFolderOpen } from "react-icons/fa";
 import { Link } from "react-router-dom";
@@ -12,7 +12,7 @@ const ProjectLists = () => {
         {
             name: "Personal Portfolio Website",
             description: "A responsive portfolio website built with React and Tailwind CSS to showcase my projects, skills, and experience.",
-            link: "https://klint-ruales.vercel.app/",
+            link: "https://orozco-portfolio.vercel.app",
         },
         {
             name: "Task Tracker Mobile App",

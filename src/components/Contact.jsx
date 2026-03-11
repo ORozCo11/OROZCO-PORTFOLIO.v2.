@@ -114,8 +114,8 @@ import { FaUserFriends, FaPaperPlane,
                 </a>
 
                 <a 
-                href="/OrozcoRESUME.pdf"
-                download="OrozcoRESUME.pdf"
+                href="/OROZCO-WITH-POSITION.pdf"
+                download="OROZCO-WITH-POSITION.pdf"
                 className="w-full flex items-start gap-4 p-3 bg-[var(--bg-color)] border border-[var(--border-color)] rounded-xl hover:border-[var(--text-secondary)] transition-all text-left cursor-pointer"
                 >
                     <div className="p-2 bg-[var(--card-bg)] rounded-lg border border-[var(--border-color)]">

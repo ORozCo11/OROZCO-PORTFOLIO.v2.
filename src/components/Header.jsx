@@ -93,8 +93,8 @@ const Header = ({ theme, toggleTheme }) => {
             </a>
             
             <a 
-              href="/OrozcoRESUME.pdf"           
-              download="OrozcoRESUME.pdf"
+              href="/OROZCO-WITH-POSITION.pdf"           
+              download="OROZCO-WITH-POSITION.pdf"
               className={`flex items-center gap-2 border px-5 py-2.5 rounded-xl font-medium transition-colors cursor-pointer ${isDark ? 'bg-slate-800 text-white border-slate-700 hover:bg-slate-700' : 'bg-white text-black border-gray-200 hover:bg-gray-100'}`}
             >
               <FaDownload className={isDark ? "text-gray-300" : "text-gray-700"}/>
