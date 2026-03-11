@@ -11,8 +11,8 @@ const TechStackLists = () => {
         {
             title: "Frontend",
             skills: [
-                { name: "HTML & CSS", percentage: 90 },
-                { name: "JavaScript", percentage: 60 },
+                { name: "HTML & CSS", percentage: 75 },
+                { name: "JavaScript", percentage: 50 },
                 { name: "React", percentage: 50 },
                 { name: "Tailwind CSS", percentage: 50 },
             ]
@@ -29,8 +29,8 @@ const TechStackLists = () => {
         {
             title: "Tools",
             skills: [
-                { name: "Git & GitHub", percentage: 80 },
-                { name: "VS Code ", percentage: 90 },
+                { name: "Git & GitHub", percentage: 75 },
+                { name: "VS Code ", percentage: 75 },
             ]
         },
         {

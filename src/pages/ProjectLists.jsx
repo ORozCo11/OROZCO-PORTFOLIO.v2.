@@ -9,19 +9,11 @@ const ProjectLists = () => {
     }, []);
 
     const projects = [
-        {
-            name: "Personal Portfolio Website",
-            description: "A responsive portfolio website built with React and Tailwind CSS to showcase my projects, skills, and experience.",
-            link: "https://orozco-portfolio.vercel.app",
-        },
-        {
-            name: "Task Tracker Mobile App",
-            description: "A mobile app developed using React Native to help users manage their tasks and improve productivity.",
-            link: "/TaskTracker.apk"
-        }
+       
     ]
 
     return(
+        
         <div className="container max-w-3xl mx-auto py-12">
             <div className="card rounded-3xl">
                 <div className="flex items-center gap-4 mb-8">
@@ -42,14 +34,18 @@ const ProjectLists = () => {
                         >
                             <h3 className="text-sm font-bold group-hover:text-blue-500 transition-colors">
                                 {projects.name}
+                                
                             </h3>
                             <p className="text-xs mt-1 opacity-70 mb-3">
                                 {projects.description}
                             </p>
+                            
                             <a href={projects.link} target="_blank" rel="noopener noreferrer" className="text-xs text-blue-500 mt-auto hover:underline w-fit">
                                 View Project
                             </a>
+                            
                         </div>
+                        
                     ))}
                 </div>
             </div>

@@ -32,7 +32,7 @@ const AIChatButton = () => {
     return "John Paul Orozco's technical skills include HTML, CSS, JavaScript, PHP, Java, and C. He also has experience with React, Laravel, Node.js, and Express.js. For databases he works with MySQL, and he has experience with tools like Power Apps, Power Automate, Power BI, Git, GitHub, and VS Code.";
   }
    if (text.includes("Jhesrael") || text.includes("Samuel") || text.includes("Bryle") || text.includes("Klint")){
-    return "They are my friend niggas";
+    return "They are my friends";
   }
 
   if (text.includes("project") || text.includes("portfolio") || text.includes("built")) {
