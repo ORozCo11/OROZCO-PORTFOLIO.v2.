@@ -26,45 +26,53 @@ const AIChatButton = () => {
   }, [messages]);
 
   const getBotResponse = (userInput) => {
-    const text = userInput.toLowerCase();
+  const text = userInput.toLowerCase();
 
-    if (text.includes("skill") || text.includes("tech") || text.includes("stack") || text.includes("tools")) {
-      return "John Paul Orozco's  technical skills include HTML, CSS, JavaScript";
-    }
-    if (text.includes("project") || text.includes("portfolio") || text.includes("built")) {
-      return "Some of his notable projects include a C-based Console Game with a live WebSocket dashboard, and a mental health platform that won 3rd place in the Wakuworks Social Innovation Competition!";
-    }
-    if (text.includes("education") || text.includes("school") || text.includes("degree") || text.includes("study")) {
-      return "He is currently taking an Associate Degree in Computer Technology (Software Development) at the University of San Jose - Recoletos, graduating in December 2026.";
-    }
-    if (text.includes("experience") || text.includes("work") || text.includes("job") || text.includes("intern")) {
-      return "Klint has a strong passion for learning and staying up-to-date with the latest technologies and trends in software development.He is a Digital Designer Trainee at Datawords Philippines and participated in the Youth Empowerment Session at Synchrony. He also has hands-on experience building full-stack applications and working with various technologies through personal projects.";
-    }
-    if (text.includes("contact") || text.includes("email") || text.includes("hire") || text.includes("reach")) {
-      return "You can reach Klint directly at klint.ruales@student.passerellesnumeriques.org or use the 'Schedule a Call' button on his profile!";
-    }
-    if(text.includes("hobby") || text.includes("interest") || text.includes("passion") || text.includes("like")) {
-      return "Klint enjoys exploring new technologies, building personal projects, and contributing to open-source. He also has a passion for design and creativity, which is reflected in his work as a digital designer.";
-    }
-    if(text.includes("strength") || text.includes("weakness") || text.includes("improve") || text.includes("challenge")) {
-      return "Klint's strengths include his strong work ethic, adaptability, and eagerness to learn. He is always looking for ways to improve his skills and take on new challenges. As for areas of improvement, he is continuously working on enhancing his knowledge of backend development and cloud technologies.";
-    }
-    if(text.includes("goal") || text.includes("future") || text.includes("aspire") || text.includes("plan")) {
-      return "Klint aspires to become a well-rounded software developer with expertise in both frontend and backend technologies. He plans to continue building his portfolio, contributing to open-source projects, and gaining industry experience through internships and collaborations.";
-    }
-    if(text.includes("fun fact") || text.includes("random") || text.includes("interesting") || text.includes("quirky")) {
-      return "A fun fact about Klint is that he has a background in digital design, which gives him a unique perspective when it comes to creating user-friendly and visually appealing applications!";
-    }
-    if(text.includes("certification") || text.includes("course") || text.includes("learned") || text.includes("training")) {
-      return "Klint has completed various online courses on Coursera, Cisco and certifications in web development, programming languages, and design. He is always eager to learn new skills and stay updated with the latest industry trends!";
-    }
-    if (text.includes("hello") || text.includes("hi") || text.includes("hey")) {
-      return "Hello! How can I help you learn more about Klint today?";
-    }
+  if (text.includes("skill") || text.includes("tech") || text.includes("stack") || text.includes("tools") || text.includes("programming") || text.includes("programming languages")){
+    return "John Paul Orozco's technical skills include HTML, CSS, JavaScript, PHP, Java, and C. He also has experience with React, Laravel, Node.js, and Express.js. For databases he works with MySQL, and he has experience with tools like Power Apps, Power Automate, Power BI, Git, GitHub, and VS Code.";
+  }
+   if (text.includes("Jhesrael") || text.includes("Samuel") || text.includes("Bryle") || text.includes("Klint")){
+    return "They are my friend niggas";
+  }
 
-    return "That's a great question! For more specific details, please feel free to email Klint directly at klint.ruales@student.passerellesnumeriques.org.";
-  };
+  if (text.includes("project") || text.includes("portfolio") || text.includes("built")) {
+    return "John Paul is currently working as a Backend Developer in the USJ-R Capstone Hackathon where he implements backend logic and system features. He has also built data-driven applications using Power Apps and Power BI and developed RESTful APIs using Node.js and Express.js during his backend development bootcamp.";
+  }
 
+  if (text.includes("education") || text.includes("school") || text.includes("degree") || text.includes("study")) {
+    return "John Paul Orozco is pursuing an Associate Degree in Computer Technology with a major in Software Development at the University of San Jose–Recoletos in Cebu City.";
+  }
+
+  if (text.includes("experience") || text.includes("work") || text.includes("intern") || text.includes("training")) {
+    return "John Paul gained experience through the Alliance Rapid Application Development program where he built data-driven dashboards using Power Apps and Power BI and automated processes using Power Automate. He also completed a Backend Development Bootcamp where he developed RESTful APIs using Node.js and Express.js and designed MySQL databases.";
+  }
+
+  if (text.includes("competition") || text.includes("contest")) {
+    return "John Paul participated in the Computer Programming 2 C Competition where he solved timed algorithmic challenges using the C programming language and demonstrated strong debugging and problem-solving skills.";
+  }
+
+  if (text.includes("sport") || text.includes("basketball") || text.includes("hobby") || text.includes("interest")) {
+    return "Outside of technology, John Paul enjoys playing basketball. It helps him stay active, build teamwork skills, and maintain balance between studying and personal life.";
+  }
+
+  if (text.includes("strength") || text.includes("soft skill") || text.includes("ability")) {
+    return "John Paul's strengths include problem solving, analytical thinking, adaptability, and learning agility. These skills help him quickly understand new technologies and collaborate effectively with teams.";
+  }
+
+  if (text.includes("goal") || text.includes("future") || text.includes("career")) {
+    return "John Paul aims to become a professional software developer and continue improving his skills in backend development, full-stack applications, and modern web technologies while contributing to impactful software projects.";
+  }
+
+  if (text.includes("contact") || text.includes("email") || text.includes("hire") || text.includes("reach")) {
+    return "You can contact John Paul Orozco through email at johnpaulorozco945@gmail.com or visit his portfolio website at orozco-portfolio.vercel.app.";
+  }
+
+  if (text.includes("hello") || text.includes("hi") || text.includes("hey")) {
+    return "Hello! I'm John Paul Orozco's virtual assistant. Feel free to ask about his skills, projects, education, experience, or interests.";
+  }
+
+  return "That's a great question! You can learn more about John Paul through his portfolio or contact him directly via email.";
+};
   const handleSend = () => {
     if (!inputValue.trim() || isLoading) return;
 
