@@ -9,8 +9,10 @@ const BeyondCoding = () => {
                 <h2 className="text-lg font-bold">Beyond Coding</h2>
             </div>
             <div className="space-y-4 text-sm leading-tight">
-                <p>I stay active through running, biking, and hiking, which keeps me energized and focused, fueling creativity and productivity in my work.</p>
-                <p>I'm also involved in church activities, volunteering, and community service, strengthening my teamwork and leadership skills.</p>
+                <p>I love playing guitar, my hobby is singing, my favorate sport is basketball and I am a DAMA grandsmaster.</p>
+                <p>Curious about termux.</p>
+              
+              
             </div>
         </div>
     );

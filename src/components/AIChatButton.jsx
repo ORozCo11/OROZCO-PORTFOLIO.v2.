@@ -11,7 +11,7 @@ const AIChatButton = () => {
   const [messages, setMessages] = useState([
     {
       role: "model",
-      text: "Hi! I'm Klint's virtual assistant. Ask me about his skills, projects, education, or experience!"
+      text: "Hi! I'm Orozco's virtual assistant. Ask me about his skills, projects, education, experience and more !"
     }
   ]);
 
@@ -29,7 +29,7 @@ const AIChatButton = () => {
     const text = userInput.toLowerCase();
 
     if (text.includes("skill") || text.includes("tech") || text.includes("stack") || text.includes("tools")) {
-      return "Klint's technical skills include HTML, CSS, JavaScript, ReactJs, PHP, Python, SQL, C#, Java, C, Git, Docker, Linux, Figma, and Photoshop.";
+      return "John Paul Orozco's  technical skills include HTML, CSS, JavaScript";
     }
     if (text.includes("project") || text.includes("portfolio") || text.includes("built")) {
       return "Some of his notable projects include a C-based Console Game with a live WebSocket dashboard, and a mental health platform that won 3rd place in the Wakuworks Social Innovation Competition!";
@@ -92,7 +92,7 @@ const AIChatButton = () => {
 
           <div className="bg-blue-600 p-4 text-white flex justify-between items-center z-10">
             <div className="flex items-center gap-2 font-bold text-sm">
-              <FaRobot className="text-xl" /> Ask about Klint
+              <FaRobot className="text-xl" /> Ask about John Paul
             </div>
             <button onClick={toggleChat} className="hover:text-blue-200 transition-colors">
               <IoClose size={24} />

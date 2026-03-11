@@ -17,18 +17,12 @@ const About = () => {
                 <p>
                     Hi, I'm 
                     <span className="font-semibold mx-1" style={{ color: 'var(--text-primary)' }}>
-                        Klint M. Ruales
+                        John Paul Orozo
                     </span> 
-                    - I have strong analytical and problem-solving skills with hands-on experience in programming and building user-centered applications. I enjoy turning ideas into practical, efficient digital solutions through clean code and thoughtful design.
-                </p>
-                <p>
-                     I'm passionate about learning new technologies and staying up-to-date with industry trends, which helps me continuously improve and adapt in the fast-paced world of software development.
-                </p>
-                <p>
-                    Currently seeking internship or entry-level opportunities where I can apply my technical skills, grow as a developer, and contribute to meaningful projects.
-                </p>
+                    Motivated student pursuing an Associate in Computer Technology with a major in Software Development at the University of San Jose–Recoletos. Eager to apply foundational knowledge in software development to real-world projects and practical solutions. Known for adaptability, collaboration, and a strong commitment to continuous learning. Seeking an entry-level software development opportunity to contribute technical knowledge, problem-solving abilities, and a passion for building impactful software.
+                    </p>
                 <p className="font-semibold mx-1" style={{ color: 'var(--text-primary)' }}>
-                    Let's connect — I'd love to support your next project.
+                    Let's work together !
                 </p>
             </div>
         </div>

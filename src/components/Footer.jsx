@@ -4,7 +4,7 @@ const Footer = () => {
   return (
     <footer className="py-8 text-center">
       <p className="text-sm font-medium opacity-60">
-        &copy; {new Date().getFullYear()} Klint M. Ruales. All rights reserved.
+        &copy; {new Date().getFullYear()} John Paul Orozco. All rights reserved.
       </p>
     </footer>
   );

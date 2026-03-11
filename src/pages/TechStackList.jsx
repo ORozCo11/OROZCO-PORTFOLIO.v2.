@@ -11,38 +11,33 @@ const TechStackLists = () => {
         {
             title: "Frontend",
             skills: [
-                { name: "HTML & CSS", percentage: 95 },
-                { name: "JavaScript", percentage: 85 },
-                { name: "React", percentage: 80 },
-                { name: "Tailwind CSS", percentage: 85 },
+                { name: "HTML & CSS", percentage: 90 },
+                { name: "JavaScript", percentage: 60 },
+                { name: "React", percentage: 50 },
+                { name: "Tailwind CSS", percentage: 50 },
             ]
         },
         {
             title: "Backend & Database",
             skills: [
-                { name: "Python", percentage: 85 },
+                { name: "Java", percentage: 75 },
+                { name: "MySQL", percentage: 75 },
                 { name: "PHP & Laravel", percentage: 75 },
-                { name: "SQL (MySQL & PostgreSQL)", percentage: 80 },
-                { name: "C# & Java", percentage: 70 },
-                { name: "Node.js", percentage: 70 },
+                { name: "Node.js", percentage: 50 },
             ]
         },
         {
-            title: "Tools & DevOps",
+            title: "Tools",
             skills: [
-                { name: "Git & GitHub", percentage: 85 },
-                { name: "VS Code & Postman", percentage: 90 },
-                { name: "Docker & Linux", percentage: 75 },
-                { name: "Jenkins & npm", percentage: 75 },
-                { name: "Burp Suite", percentage: 65 },
+                { name: "Git & GitHub", percentage: 80 },
+                { name: "VS Code ", percentage: 90 },
             ]
         },
         {
             title: "Design Tools",
             skills: [
-                { name: "Figma", percentage: 80 },
-                { name: "Adobe Photoshop", percentage: 75 },
-                { name: "Canva", percentage: 90 },
+                { name: "Figma", percentage: 75 },
+                { name: "Canva", percentage: 75 },
             ]
         }
     ];

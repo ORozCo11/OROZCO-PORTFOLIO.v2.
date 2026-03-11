@@ -5,13 +5,13 @@ const Recommendations = () => {
 
     const testimonials = [
         {
-            text: "Klint is very dedicated and passionate about his work. He consistently goes above and beyond to deliver high-quality results.",
-            name: "Kent John Navarro",
+            text: "John Paul Orozco is a committed and innovative individual who takes pride in producing quality work. His ability to adapt, collaborate, and solve complex problems makes him a valuable member of any organization.",
+            name: "Bryle Solon",
             role: "Student at University of San Jose - Recoletos",
         },
         {
-            text: "Klint has a great eye for design and pays attention to detail. His creativity and problem-solving skills make him a valuable asset to any team.",
-            name: "Milven Gay",
+            text: "John Paul Orozco is a proactive and detail-oriented professional who approaches every task with dedication and focus. His ability to analyze problems and develop effective solutions makes him a strong contributor in any collaborative environment.",
+            name: "Klint Ruales",
             role: "Student at University of San Jose - Recoletos",
         }
     ];

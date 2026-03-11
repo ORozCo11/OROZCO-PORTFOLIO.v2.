@@ -9,30 +9,12 @@ const CertificationLists = () => {
         window.scrollTo(0, 0);
     }, [])
     const certs = [
-        {
-        name: "Using Python to Interact with the Operating System",
-        issuer: "Coursera",
-        link: "https://www.coursera.org/account/accomplishments/certificate/9Z5K7Z6K8Z3C"
-      },
-      {
-        name: "Crash Course on Python",
-        issuer: "Coursera",
-        link: "https://www.coursera.org/account/accomplishments/certificate/9Z5K7Z6K8Z3C"
-      },
-      {
-        name: "Foundations of Cybersecurity",
-        issuer: "Coursera",
-        link: "https://www.coursera.org/account/accomplishments/certificate/9Z5K7Z6K8Z3C"
-      },
-      {
-        name: "Tech Talk: Generative AI",
-        issuer: "Accenture",
-        link: "https://www.coursera.org/account/accomplishments/certificate/9Z5K7Z6K8Z3C"
-      }
+        
     ]
 
     return(
         <div className="container max-w-3xl mx-auto py-12">
+            
             <div className="card rounded-3xl">
                 <div className="flex items-center gap-4 mb-8">
                     <Link to="/" 
@@ -42,7 +24,11 @@ const CertificationLists = () => {
                     <div className="flex items-center gap-2">
                         <BiBadge className="text-2xl"/>
                         <h1 className="text-2xl font-bold">All Certifications</h1>
+                       
+                     
+                        
                     </div>
+                       <h3>No more certifications yet...</h3>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {certs.map((cert, index) => (

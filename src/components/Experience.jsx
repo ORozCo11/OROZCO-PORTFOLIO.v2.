@@ -6,22 +6,33 @@ const Experience = () => {
         {
             role: "Associate Degree in Computer Technology Major in Software Developer",
             company: "University of San Jose - Recoletos",
-            year: "2026",
+            year: "Expected Graduation: December 2026",
+        },
+        {
+            role: "Rapid Application Development Trainee",
+            company: "Alliance Software Inc.",
+            year: " Aug 2025 - Dec 2025",
+
+        },
+          {
+            role: "JP Morgan Chase & Co. Session Participant",
+            company: "JP Morgan Chase & Co.",
+            year: "Jul 2025 - Present",
         },
         {
             role: "Youth Empowerment Session Participant",
             company: "Synchrony",
-            year: "2025",
+            year: "May 2025 - Present",
         },
         {
-            role: "Digital Designer",
-            company: "Datawords Philippines",
-            year: "2025",
+            role: "Backend Development Bootcamp",
+            company: "Passerelles Numeriques Summer Class",
+            year: "May 2025",
         },
         {
             role: "Hello World!",
             company: "Write my first line of code!",
-            year: "2024",
+            year: "Aug 2024",
         },
     ]
 
@@ -29,7 +40,7 @@ const Experience = () => {
         <div className="card rounded-3xl h-fit">
             <div className="flex items-center gap-2 mb-6">
                 <RiLayoutMasonryLine className="text-lg"/>
-                <h2 className="text-lg font-bold">Experience</h2>
+                <h2 className="text-lg font-bold">Journey Experience</h2>
             </div>
             
             <div className="relative border-l border-[var(--border-color)] ml-4 space-y-8 pb-2">

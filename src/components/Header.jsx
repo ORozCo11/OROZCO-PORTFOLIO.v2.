@@ -4,7 +4,7 @@ import { MdVerified } from "react-icons/md";
 
 const Header = ({ theme, toggleTheme }) => {
   
-  const text = "Klint Morales Ruales";
+  const text = "John Paul Orozco";
   const [displayedText, setDisplayedText] = useState("");
   const [index, setIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
@@ -49,7 +49,7 @@ const Header = ({ theme, toggleTheme }) => {
         
         <div className="flex-shrink-0">
           <img
-            src="R.png"
+            src="orozco.jpg"
             alt="profile"
             className={`w-35 h-40 md:w-40 md:h-45 rounded-2xl object-cover mt-3 shadow-sm transition-colors duration-300 ${isDark ? 'bg-slate-800' : 'bg-gray-100'}`}
           />
@@ -71,13 +71,13 @@ const Header = ({ theme, toggleTheme }) => {
           </div>
 
           <p className={`text-2xl font-medium mb-6 transition-colors duration-300 ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>
-            Junior Full-Stack Developer <span className="text-gray-300 mx-2">|</span> Data Analyst
+            Software Developer <span className="text-gray-300 mx-2"></span>
           </p>
 
           <div className="flex flex-wrap justify-center md:justify-start gap-3">
             
             <a
-            href="https://calendly.com/klintruales11"
+            href="https://calendly.com/johnpaulorozco945"
             target="_blank"
             rel="noopener noreferrer"
             className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-medium transition-colors shadow-lg ${isDark ? 'bg-white text-black hover:bg-gray-200' : 'bg-gray-900 hover:bg-black text-white shadow-gray-200'}`}>
@@ -86,15 +86,15 @@ const Header = ({ theme, toggleTheme }) => {
             </a>
             
             <a
-            href="mailto:klintruales11@gmail.com?subject=Project Inquiry"
+            href="mailto:johnpaulorozco945@gmail.com?subject=Project Inquiry"
             className={`flex items-center gap-2 border px-5 py-2.5 rounded-xl font-medium transition-colors ${isDark ? 'bg-slate-800 text-white border-slate-700 hover:bg-slate-700' : 'bg-white text-black border-gray-200 hover:bg-gray-100'}`}>
               <FaEnvelope className={isDark ? "text-gray-300" : "text-gray-700"}/>
               <span>Send Email</span>
             </a>
             
             <a 
-              href="/Klint_Ruales_Resume.pdf"           
-              download="Klint_Ruales_Resume.pdf"
+              href="/OrozcoRESUME.pdf"           
+              download="OrozcoRESUME.pdf"
               className={`flex items-center gap-2 border px-5 py-2.5 rounded-xl font-medium transition-colors cursor-pointer ${isDark ? 'bg-slate-800 text-white border-slate-700 hover:bg-slate-700' : 'bg-white text-black border-gray-200 hover:bg-gray-100'}`}
             >
               <FaDownload className={isDark ? "text-gray-300" : "text-gray-700"}/>

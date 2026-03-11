@@ -6,20 +6,12 @@ import { Link } from "react-router-dom";
 const Certifications = () => {
     const certs = [
       {
-        name: "Using Python to Interact with the Operating System",
-        issuer: "Coursera",
+        name: "Rapid Application Development",
+        issuer: "Alliance Software Inc.",
       },
       {
-        name: "Crash Course on Python",
-        issuer: "Coursera",
-      },
-      {
-        name: "Foundations of Cybersecurity",
-        issuer: "Coursera",
-      },
-      {
-        name: "Tech Talk: Generative AI",
-        issuer: "Accenture",
+        name: "Rapid Application Development (Certificate of Merit)",
+        issuer: "Alliance Software Inc.",
       }
     ]
 
@@ -29,7 +21,7 @@ const Certifications = () => {
         <div className="flex justify-between items-center mb-6">
           <div className="flex items-center gap-2">
             <BiBadgeCheck className="text-xl"/>
-            <h2 className="text-lg font-bold">Recent Certifications</h2>
+            <h2 className="text-lg font-bold">Certifications</h2>
           </div>
           <Link to="/all-certifications" className="text-xs font-semibold opacity-60 hover:opacity-100 flex items-center gap-1 transition-opacity">
             View All <FaArrowRight className="text-[10px]"/>
